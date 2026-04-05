@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Art of Minimalism | Minimalist</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #4f46e5;
+        --color-background: #f8fafc;
+        --color-card: #ffffff;
+        --color-text-main: #0f172a;
+        --color-text-muted: #64748b;
+      }
+      body {
+        background-color: var(--color-background);
+        color: var(--color-text-main);
+      }
+    </style>
+  </head>
+  <body class="antialiased min-h-screen flex flex-col font-sans">
+    <nav class="bg-card border-b border-gray-200 sticky top-0 z-20 shadow-sm">
+      <div class="max-w-screen-xl mx-auto p-4 flex justify-between items-center">
+        <a href="index.html" class="text-2xl font-bold text-primary tracking-tight">Minimalist.</a>
+        <div class="space-x-4 text-sm font-medium">
+          <a href="index.html" class="text-text-muted hover:text-primary transition-colors">&larr; Back</a>
+        </div>
+      </div>
+    </nav>
+    <main class="flex-grow max-w-screen-xl mx-auto w-full p-4 md:p-8 mt-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <article class="lg:col-span-8">
+          <header class="mb-10">
+            <span class="text-xs uppercase text-primary font-semibold tracking-wider bg-indigo-50 px-3 py-1 rounded-full">Design</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold mt-6 mb-6 leading-tight">The Art of Minimalism in Web Design</h1>
+            <div class="text-sm text-text-muted flex items-center space-x-2">
+              <span>Alex Rivera</span>
+              <span>&bull;</span>
+              <span>Oct 24, 2023</span>
+              <span>&bull;</span>
+              <span>8 min read</span>
+            </div>
+          </header>
+
+          <img class="w-full h-auto rounded-2xl shadow-md mb-12 object-cover max-h-96" src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Workspace">
+
+          <div class="text-lg text-text-main leading-8">
+            <p class="text-xl text-text-muted font-light mb-8 leading-9">Minimalism in web design is more than just a passing trend. It's a fundamental approach to creating interfaces that are both aesthetically pleasing and highly functional.</p>
+
+            <h2 class="text-3xl font-bold mt-8 mb-4">Less is More</h2>
+            <p class="mb-6">When we say "less is more," we are referencing the idea that limiting design elements can actually improve the user's focus and understanding. A cluttered interface demands cognitive effort from the user. Every additional border, color, or animation is a potential distraction from the core message of the website.</p>
+
+            <p class="mb-6">Consider the most successful digital products today. They predominantly use generous white space, clear typography, and an intentional color palette. This isn't laziness; it's a deliberate choice to enhance usability.</p>
+
+            <blockquote class="border-l-4 border-primary pl-4 my-8 italic text-text-muted">
+              "Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away."
+            </blockquote>
+
+            <h2 class="text-3xl font-bold mt-8 mb-4">The Implementation Phase</h2>
+            <p class="mb-6">Implementing a minimal design often proves to be surprisingly difficult. It requires discipline. The temptation to add "just one more feature" or "a tiny little flourish" is ever-present. Frameworks like Tailwind CSS have made it significantly easier to adhere to design systems and keep styling consistent.</p>
+
+            <p class="mb-6">In practice, the best minimalist layouts are still rich in meaning: clear hierarchy, intentional spacing, and strong content blocks. The objective is not to remove personality, but to remove noise.</p>
+          </div>
+        </article>
+
+        <aside class="lg:col-span-4">
+          <div class="lg:sticky lg:top-24 space-y-6">
+            <section class="bg-card border border-gray-200 rounded-2xl p-6 shadow-sm">
+              <h3 class="text-sm uppercase tracking-wider font-semibold text-text-muted mb-4">On This Page</h3>
+              <ul class="space-y-3 text-sm">
+                <li><a href="#" class="hover:text-primary transition-colors">Introduction</a></li>
+                <li><a href="#" class="hover:text-primary transition-colors">Less is More</a></li>
+                <li><a href="#" class="hover:text-primary transition-colors">Implementation Phase</a></li>
+                <li><a href="#" class="hover:text-primary transition-colors">Final Thoughts</a></li>
+              </ul>
+            </section>
+
+            <section class="bg-card border border-gray-200 rounded-2xl p-6 shadow-sm">
+              <h3 class="text-sm uppercase tracking-wider font-semibold text-text-muted mb-4">Related Posts</h3>
+              <div class="space-y-4">
+                <a href="#" class="block group">
+                  <p class="font-semibold group-hover:text-primary transition-colors">Designing Better Reading Experiences</p>
+                  <p class="text-xs text-text-muted mt-1">6 min read</p>
+                </a>
+                <a href="#" class="block group">
+                  <p class="font-semibold group-hover:text-primary transition-colors">Why Whitespace Improves Conversion</p>
+                  <p class="text-xs text-text-muted mt-1">4 min read</p>
+                </a>
+                <a href="#" class="block group">
+                  <p class="font-semibold group-hover:text-primary transition-colors">Typography Rules for Blogs</p>
+                  <p class="text-xs text-text-muted mt-1">5 min read</p>
+                </a>
+              </div>
+            </section>
+
+            <section class="bg-card border border-gray-200 rounded-2xl p-6 shadow-sm">
+              <h3 class="text-sm uppercase tracking-wider font-semibold text-text-muted mb-4">Tags</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="text-xs px-3 py-1 rounded-full bg-indigo-50 text-primary">Minimalism</span>
+                <span class="text-xs px-3 py-1 rounded-full bg-sky-50 text-sky-700">UX</span>
+                <span class="text-xs px-3 py-1 rounded-full bg-emerald-50 text-emerald-700">Layout</span>
+                <span class="text-xs px-3 py-1 rounded-full bg-rose-50 text-rose-700">Typography</span>
+              </div>
+            </section>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="bg-card border-t border-gray-200 mt-20">
+      <div class="max-w-screen-xl mx-auto p-6 md:p-8 text-center text-sm text-text-muted">
+        <span class="font-bold text-primary block mb-2">Minimalist.</span>
+        © 2026 Minimalist Blog.
+      </div>
+    </footer>
+  </body>
+</html>
